@@ -1,0 +1,212 @@
+media:
+- name: images
+  input: images
+  output: images
+- name: files
+  input: files
+  output: files
+content:
+- name: site
+  label: Website content
+  type: file
+  path: data.json
+  fields:
+  - name: profile
+    type: object
+    fields:
+    - name: name
+      type: string
+    - name: headline
+      type: text
+    - name: description
+      type: text
+    - name: email
+      type: string
+    - name: github
+      type: string
+    - name: linkedin
+      type: string
+    - name: cvUrl
+      type: file
+      options:
+        media: files
+    - name: footerCta
+      type: string
+    - name: availability
+      type: string
+    - name: counterLabel
+      type: string
+  - name: experience
+    type: object
+    list: true
+    fields:
+    - name: role
+      type: string
+    - name: company
+      type: string
+    - name: location
+      type: string
+    - name: period
+      type: string
+    - name: isCurrent
+      type: boolean
+    - name: highlights
+      type: string
+      list: true
+    - name: stack
+      type: string
+      list: true
+    - name: startDate
+      label: Start date
+      type: date
+  - name: projects
+    type: object
+    list: true
+    fields:
+    - name: title
+      type: string
+    - name: category
+      type: string
+    - name: summary
+      type: text
+    - name: architecture
+      type: text
+    - name: stack
+      type: string
+      list: true
+    - name: liveUrl
+      type: string
+    - name: repoUrl
+      type: string
+    - name: images
+      type: object
+      list:
+        max: 3
+      fields:
+      - name: src
+        label: Image
+        type: image
+        options:
+          media: images
+      - name: caption
+        type: string
+  - name: stacks
+    type: object
+    list: true
+    fields:
+    - name: category
+      type: string
+    - name: items
+      type: string
+      list: true
+  - name: education
+    type: object
+    list: true
+    fields:
+    - name: title
+      type: string
+    - name: org
+      type: string
+    - name: period
+      type: string
+  - name: nav
+    type: object
+    fields:
+    - name: work
+      type: string
+    - name: experience
+      type: string
+    - name: stack
+      type: string
+    - name: education
+      type: string
+    - name: contact
+      type: string
+  - name: buttons
+    type: object
+    fields:
+    - name: work
+      type: string
+    - name: contact
+      type: string
+  - name: sections
+    type: object
+    fields:
+    - name: work
+      type: object
+      fields:
+      - name: eyebrow
+        type: string
+      - name: title
+        type: string
+    - name: experience
+      type: object
+      fields:
+      - name: eyebrow
+        type: string
+      - name: title
+        type: string
+    - name: stack
+      type: object
+      fields:
+      - name: eyebrow
+        type: string
+      - name: title
+        type: string
+    - name: education
+      type: object
+      fields:
+      - name: eyebrow
+        type: string
+      - name: title
+        type: string
+  - name: labels
+    label: Buttons and small labels
+    type: object
+    fields:
+    - name: siteTitle
+      type: string
+    - name: resume
+      type: string
+    - name: copyEmail
+      type: string
+    - name: copied
+      type: string
+    - name: copyFailed
+      type: string
+    - name: all
+      type: string
+    - name: caseStudy
+      type: string
+    - name: live
+      type: string
+    - name: code
+      type: string
+    - name: viewCode
+      type: string
+    - name: visitLive
+      type: string
+    - name: overview
+      type: string
+    - name: architecture
+      type: string
+    - name: builtWith
+      type: string
+    - name: active
+      type: string
+    - name: github
+      type: string
+    - name: linkedin
+      type: string
+    - name: years
+      type: string
+    - name: months
+      type: string
+    - name: days
+      type: string
+    - name: hours
+      type: string
+    - name: minutes
+      type: string
+    - name: seconds
+      type: string

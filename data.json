@@ -1,0 +1,214 @@
+{
+  "profile": {
+    "name": "Dip Kishor Regmi",
+    "headline": "Full-stack .NET & Next.js developer building reliable enterprise web apps and biometric systems.",
+    "description": "I specialize in C#, ASP.NET Core, and React/Next.js—turning complex payroll workflows, hardware integrations, and data-heavy systems into clean, maintainable software.",
+    "email": "contact@dipkishor.com.np",
+    "github": "https://github.com/Dip-Kishor",
+    "linkedin": "https://www.linkedin.com/in/dip-kishor-regmi-9b7a6631b/",
+    "cvUrl": "files/cv.pdf",
+    "footerCta": "Want to discuss a role or engineering project?",
+    "availability": "Open to software engineering opportunities · Nepal",
+    "counterLabel": "Professional experience"
+  },
+  "experience": [
+    {
+      "role": "Software Developer",
+      "company": "Riddhasoft Pvt. Ltd.",
+      "location": "Kathmandu, Nepal",
+      "period": "2023 — 2026",
+      "startDate": "2023-01-01",
+      "isCurrent": false,
+      "highlights": [
+        "Engineered Attendance Device Management System (ADMS) syncing real-time logs from Hikvision & ZKTeco biometric devices.",
+        "Built and maintained core payroll, leave, and shift modules for Ehajiri HRMS."
+      ],
+      "stack": [
+        "C#",
+        "ASP.NET Core",
+        "MS SQL Server",
+        "REST APIs",
+        "JavaScript"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Ehajiri — HRMS & Biometric Attendance",
+      "category": "Enterprise Web App",
+      "summary": "Automated payroll calculation and real-time attendance sync across distributed Hikvision and ZKTeco biometric terminals.",
+      "architecture": "Designed an ADMS listener service in ASP.NET Core to ingest real-time punch logs from Hikvision and ZKTeco hardware over HTTP/TCP, deduplicating events in MS SQL Server and feeding automated shift/overtime payroll engines.",
+      "stack": [
+        "ASP.NET Core",
+        "MS SQL Server",
+        "React",
+        "ADMS"
+      ],
+      "liveUrl": "",
+      "repoUrl": "",
+      "images": [
+        {
+          "src": "images/projects/hrms/1.jpg",
+          "caption": "Attendance dashboard"
+        },
+        {
+          "src": "images/projects/hrms/2.jpg",
+          "caption": "Biometric attendance logs"
+        },
+        {
+          "src": "images/projects/hrms/3.jpg",
+          "caption": "Payroll summary"
+        }
+      ]
+    },
+    {
+      "title": "Hotel Management System",
+      "category": "Enterprise Web App",
+      "summary": "End-to-end front-desk operations, room reservations, invoicing, and daily occupancy reporting suite.",
+      "architecture": "Built transactional reservation locking, dynamic room-rate calendars, and automated VAT billing modules backed by normalized SQL Server stored procedures.",
+      "stack": [
+        "C#",
+        ".NET Core",
+        "SQL Server",
+        "Bootstrap"
+      ],
+      "liveUrl": "",
+      "repoUrl": "",
+      "images": [
+        {
+          "src": "images/projects/hms/1.jpg",
+          "caption": "Front desk and reservations"
+        },
+        {
+          "src": "images/projects/hms/2.jpg",
+          "caption": "Point of sale"
+        },
+        {
+          "src": "images/projects/hms/3.jpg",
+          "caption": "Kitchen order tracking"
+        }
+      ]
+    },
+    {
+      "title": "Furni Emporium",
+      "category": "E-Commerce",
+      "summary": "Full-stack online furniture store with product filtering, cart management, and streamlined order checkout.",
+      "architecture": "Server-rendered product catalog with fast client-side filtering, persistent shopping cart state, and modular REST API integration.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "REST API"
+      ],
+      "liveUrl": "",
+      "repoUrl": "",
+      "images": [
+        {
+          "src": "images/projects/furni/1.jpg",
+          "caption": "Product catalog"
+        },
+        {
+          "src": "images/projects/furni/2.jpg",
+          "caption": "Shopping cart"
+        },
+        {
+          "src": "images/projects/furni/3.jpg",
+          "caption": "Checkout"
+        }
+      ]
+    }
+  ],
+  "stacks": [
+    {
+      "category": "Backend & APIs",
+      "items": [
+        "C#",
+        "ASP.NET Core",
+        "RESTful APIs",
+        "Biometric ADMS",
+        "Python"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Databases & DevOps",
+      "items": [
+        "MS SQL Server",
+        "PostgreSQL",
+        "Docker",
+        "Azure",
+        "Git / CI-CD"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "BSc.CSIT (Computer Science & Information Technology)",
+      "org": "Ambition College · Tribhuvan University",
+      "period": "2021 — 2025 · Kathmandu, Nepal"
+    }
+  ],
+  "nav": {
+    "work": "Work",
+    "experience": "Experience",
+    "stack": "Tech Stack",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "buttons": {
+    "work": "View Selected Work ↓",
+    "contact": "Get in Touch"
+  },
+  "sections": {
+    "work": {
+      "eyebrow": "Selected Work",
+      "title": "Production Systems & Projects"
+    },
+    "experience": {
+      "eyebrow": "Career",
+      "title": "Work Experience"
+    },
+    "stack": {
+      "eyebrow": "Capabilities",
+      "title": "Tech Stack"
+    },
+    "education": {
+      "eyebrow": "Credentials",
+      "title": "Education & Certifications"
+    }
+  },
+  "labels": {
+    "siteTitle": "Software Developer",
+    "resume": "Resume ↗",
+    "copyEmail": "Copy Email",
+    "copied": "Copied!",
+    "copyFailed": "Copy failed",
+    "all": "All",
+    "caseStudy": "Case Study ↗",
+    "live": "Live ↗",
+    "code": "Code ↗",
+    "viewCode": "View Code ↗",
+    "visitLive": "Visit Live ↗",
+    "overview": "Overview",
+    "architecture": "Architecture & Implementation",
+    "builtWith": "Built with",
+    "active": "Active",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "years": "Years",
+    "months": "Months",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Mins",
+    "seconds": "Secs"
+  }
+}
