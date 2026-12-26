@@ -17,7 +17,6 @@
       "company": "Riddhasoft Pvt. Ltd.",
       "location": "Kathmandu, Nepal",
       "period": "2023 — 2026",
-      "startDate": "2023-01-01",
       "isCurrent": false,
       "highlights": [
         "Engineered Attendance Device Management System (ADMS) syncing real-time logs from Hikvision & ZKTeco biometric devices.",
@@ -29,7 +28,8 @@
         "MS SQL Server",
         "REST APIs",
         "JavaScript"
-      ]
+      ],
+      "startDate": "2023-10-17"
     }
   ],
   "projects": [
@@ -44,8 +44,6 @@
         "React",
         "ADMS"
       ],
-      "liveUrl": "",
-      "repoUrl": "",
       "images": [
         {
           "src": "images/projects/hrms/1.jpg",
@@ -72,8 +70,6 @@
         "SQL Server",
         "Bootstrap"
       ],
-      "liveUrl": "",
-      "repoUrl": "",
       "images": [
         {
           "src": "images/projects/hms/1.jpg",
@@ -100,8 +96,6 @@
         "Tailwind CSS",
         "REST API"
       ],
-      "liveUrl": "",
-      "repoUrl": "",
       "images": [
         {
           "src": "images/projects/furni/1.jpg",
