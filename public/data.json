@@ -9,7 +9,8 @@
     "cvUrl": "files/cv.pdf",
     "footerCta": "Want to discuss a role or engineering project?",
     "availability": "Open to software engineering opportunities · Nepal",
-    "counterLabel": "Professional experience"
+    "counterLabel": "Professional experience",
+    "photo": "images/profile.jpg"
   },
   "experience": [
     {
@@ -72,15 +73,15 @@
       ],
       "images": [
         {
-          "src": "images/projects/hms/1.jpg",
+          "src": "images/projects/hms/1.png",
           "caption": "Front desk and reservations"
         },
         {
-          "src": "images/projects/hms/2.jpg",
+          "src": "images/projects/hms/2.png",
           "caption": "Point of sale"
         },
         {
-          "src": "images/projects/hms/3.jpg",
+          "src": "images/projects/hms/3.png",
           "caption": "Kitchen order tracking"
         }
       ]

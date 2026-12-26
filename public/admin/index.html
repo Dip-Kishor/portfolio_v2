@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Admin — Portfolio</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script src="/admin/admin.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container admin-bar">
+      <strong>Site editor</strong>
+      <span id="status" role="status">Loading…</span>
+      <div class="nav-actions">
+        <a class="btn-outline" href="/" target="_blank">View site</a>
+        <button class="btn-outline" id="restore">Previous version</button>
+        <a class="btn-outline" href="/auth/logout">Sign out</a>
+        <button class="btn-primary" id="save" disabled>Save</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <nav class="filter-group" id="tabs" aria-label="Sections"></nav>
+    <form id="form"></form>
+  </main>
+</body>
+</html>

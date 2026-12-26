@@ -1,0 +1,18 @@
+.admin-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; padding-bottom: 12px; }
+#status { font-size: .85rem; color: var(--text-muted); }
+#tabs { display: flex; width: auto; margin: 24px 0; padding: 0; order: 0; }
+#form { display: flex; flex-direction: column; gap: 16px; padding-bottom: 80px; }
+.group { display: flex; flex-direction: column; gap: 14px; padding: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.group h2 { font-size: 1rem; }
+.group .group { background: var(--bg); border-radius: var(--radius-md); }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: .82rem; font-weight: 600; }
+.field input:not([type=checkbox]), .field textarea { width: 100%; padding: 10px 12px; font: inherit; font-weight: 400; font-size: .9rem; color: var(--text-main); background: var(--bg); border: 1px solid var(--border-hover); border-radius: 8px; }
+.field.check { flex-direction: row; align-items: center; gap: 10px; }
+.field small { font-weight: 400; color: var(--text-muted); }
+.item-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.item-head div { display: flex; gap: 6px; }
+.upload { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.upload img { width: 96px; height: 60px; object-fit: cover; border-radius: 6px; border: 1px solid var(--border); }
+.danger { color: var(--red); }
+.add { align-self: flex-start; }
+button:disabled { opacity: .45; cursor: not-allowed; }

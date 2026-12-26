@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "portfolio",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  // Only your own domain serves the site
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "v2.dipkishor.com.np", "custom_domain": true }],
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "kv_namespaces": [{ "binding": "CONTENT", "id": "810856f66cd642409f265c0a14cdcf1c" }],
+  "vars": {
+    "GITHUB_CLIENT_ID": "Ov23li5TbFMLWbuGDZ9U",
+    "ADMIN_LOGIN": "Dip-Kishor"
+  }
+}

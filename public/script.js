@@ -175,6 +175,8 @@ function render() {
     n.textContent = n.dataset.text.split('.').reduce((o, k) => o?.[k], data) ?? '';
   });
   $('nav-brand').textContent = p.name;
+  if (p.photo) document.querySelector('.hero-photo').src = p.photo;
+  document.querySelector('.hero-photo').alt = 'Portrait of ' + p.name;
   $('hero-headline').textContent = p.headline;
   $('hero-description').textContent = p.description;
   $('footer-cta').textContent = p.footerCta;
