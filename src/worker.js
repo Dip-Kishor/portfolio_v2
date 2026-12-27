@@ -137,6 +137,15 @@ export default {
     const url = new URL(request.url);
     const path = url.pathname;
 
+    // One main address for Google
+    if (url.hostname === 'dipkishor.com.np') {
+      return Response.redirect(`https://www.dipkishor.com.np${path}${url.search}`, 301);
+    }
+    // Old site's pages point to the matching section
+    const old = { '/services': '/#stack', '/about': '/#experience', '/projects': '/#work', '/contact': '/#contact' };
+    const target = old[path.replace(/\/$/, '')] || (path.startsWith('/projects/') && '/#work');
+    if (target) return Response.redirect(url.origin + target, 301);
+
     if (path.startsWith('/auth/')) return authRoute(request, env, url);
 
     if (path === '/admin' || path.startsWith('/admin/')) {

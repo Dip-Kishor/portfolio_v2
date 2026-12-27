@@ -23,9 +23,10 @@ function tabs(data) {
     'Projects': [list('projects', 'Project', [F('title', 'Title'), F('category', 'Category'), F('summary', 'Summary', 'long'),
       F('architecture', 'Architecture notes', 'long'), F('stack', 'Tech used (one per line)', 'lines'),
       F('liveUrl', 'Live URL'), F('repoUrl', 'Code URL'),
-      list('images', 'Image', [F('src', 'Image', 'image'), F('caption', 'Caption')], { max: 3 })])],
+      list('images', 'Image', [F('src', 'Image', 'image'), F('caption', 'Caption')], { max: 3 })]),
+      group('profile', 'Other projects', [F('otherProjects', 'Names, separated by commas', 'long')])],
     'Tech stack': [list('stacks', 'Card', [F('category', 'Category'), F('items', 'Skills (one per line)', 'lines')])],
-    'Education': [list('education', 'Entry', [F('title', 'Title'), F('org', 'Institution'), F('period', 'Period')])],
+    'Education': [list('education', 'Entry', [F('title', 'Title'), F('org', 'Institution'), F('period', 'Period'), F('certificate', 'Certificate image (optional)', 'image')])],
     'Titles & labels': [
       group('nav', 'Menu', texts(Object.keys(data.nav))),
       group('buttons', 'Main buttons', texts(Object.keys(data.buttons))),
@@ -52,6 +53,8 @@ const defaultLabels = {
   "architecture": "Architecture & Implementation",
   "builtWith": "Built with",
   "active": "Active",
+  "otherProjects": "Other projects",
+  "viewCertificate": "View certificate ↗",
   "github": "GitHub",
   "linkedin": "LinkedIn",
   "years": "Years",
@@ -61,7 +64,7 @@ const defaultLabels = {
   "minutes": "Mins",
   "seconds": "Secs"
 };
-const complete = d => ({ ...d, labels: { ...defaultLabels, ...d.labels } });
+const complete = d => ({ ...d, education: (d.education || []).map(e => ({ certificate: '', ...e })), profile: { otherProjects: '', ...d.profile }, labels: { ...defaultLabels, ...d.labels } });
 
 let data, current = 'Profile', dirty = false;
 

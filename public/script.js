@@ -22,6 +22,8 @@ const defaults = {
   "architecture": "Architecture & Implementation",
   "builtWith": "Built with",
   "active": "Active",
+  "otherProjects": "Other projects",
+  "viewCertificate": "View certificate ↗",
   "github": "GitHub",
   "linkedin": "LinkedIn",
   "years": "Years",
@@ -48,7 +50,14 @@ function renderProjects() {
     return b;
   }));
 
-  const shown = data.projects.filter(p => activeCategory === ALL || p.category === activeCategory);
+  const shown = data.projects.filter(p => activeCategory === ALL || p.category === activeCategory).slice(0, 8);
+
+  // Names only: projects after the 8th, plus those typed in the admin
+  const others = [...data.projects.slice(8).map(p => p.title),
+    ...String(data.profile.otherProjects || '').split(',')].map(n => n.trim()).filter(Boolean);
+  const box = $('other-projects');
+  box.hidden = activeCategory !== ALL || !others.length;
+  box.innerHTML = `<h3>${esc(label('otherProjects'))}</h3><div class="tech-tags">${tags(others)}</div>`;
   $('projects-grid').innerHTML = shown.map(p => `
     <article class="project-card">
       <div>
@@ -184,7 +193,7 @@ function render() {
   $('footer-copy').textContent = `© ${new Date().getFullYear()} ${p.name}`;
   $('nav-cv-link').textContent = label('resume');
   if (p.cvUrl) $('nav-cv-link').href = p.cvUrl; else $('nav-cv-link').remove();
-  $('hero-socials').innerHTML = [link(p.github, esc(label('github'))), link(p.linkedin, esc(label('linkedin')))].filter(Boolean).join('<span>·</span>');
+  $('hero-socials').innerHTML = ['github', 'linkedin'].map(k => p[k] ? `<a href="${esc(p[k])}" class="social-icon" target="_blank" rel="noreferrer" aria-label="${esc(label(k))}" title="${esc(label(k))}"><i class="fa-brands fa-${k}" aria-hidden="true"></i></a>` : '').join('');
 
   const job = data.experience.find(j => j.isCurrent);
   $('current-role-badge').textContent = job ? `${job.role} at ${job.company} · ${job.location}` : p.availability;
@@ -208,7 +217,7 @@ function render() {
     <div class="stack-card"><h3>${esc(g.category)}</h3><div class="tech-tags">${tags(g.items)}</div></div>`).join('');
 
   $('education-grid').innerHTML = data.education.map(e => `
-    <div class="edu-card"><h3>${esc(e.title)}</h3><div class="edu-org">${esc(e.org)}</div><div class="edu-meta">${esc(e.period)}</div></div>`).join('');
+    <div class="edu-card"><h3>${esc(e.title)}</h3><div class="edu-org">${esc(e.org)}</div><div class="edu-meta">${esc(e.period)}</div>${e.certificate ? `<a class="edu-cert" href="${esc(e.certificate)}" target="_blank" rel="noreferrer"><img src="${esc(e.certificate)}" alt="Certificate: ${esc(e.title)}" loading="lazy"><span>${esc(label('viewCertificate'))}</span></a>` : ''}</div>`).join('');
 
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
 }
